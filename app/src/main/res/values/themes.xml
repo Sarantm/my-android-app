@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--
+        Uses android:Theme.Material.NoActionBar — available without any extra
+        dependency in a pure Compose project. Black background prevents the
+        white flash before Compose draws its first frame.
+    -->
+    <style name="Theme.Ammu_The_Ai_Assistant" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@android:color/black</item>
+        <item name="android:statusBarColor">@android:color/black</item>
+        <item name="android:navigationBarColor">@android:color/black</item>
+    </style>
+</resources>
